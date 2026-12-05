@@ -1,0 +1,118 @@
+/* ==========================================================================
+   BAZZXX AI — themes.css : tiga tema (Fantasy, Void, Sky)
+   ========================================================================== */
+
+/* ---------- FANTASY — ungu berpadu biru & pink ---------- */
+:root, :root[data-theme='fantasy'] {
+  --bg: #130a33;
+  --text: #f3eaff;
+  --text-dim: #b9a9e0;
+  --primary: #a855f7;
+  --secondary: #38bdf8;
+  --accent: #f472b6;
+  --glow: rgba(168, 85, 247, .5);
+  --glass: rgba(34, 18, 82, .56);
+  --glass-strong: rgba(28, 14, 70, .9);
+  --glass-border: rgba(196, 160, 255, .24);
+  --shadow: 0 12px 44px rgba(8, 3, 36, .55), inset 0 1px 0 rgba(255, 255, 255, .06);
+  --input-bg: rgba(12, 5, 44, .5);
+  --hover: rgba(255, 255, 255, .09);
+  --scroll: rgba(196, 160, 255, .35);
+  --track: rgba(255, 255, 255, .14);
+  --grad: linear-gradient(135deg, #38bdf8 0%, #a855f7 52%, #f472b6 100%);
+  --bubble-user: linear-gradient(135deg, #8b5cf6, #38bdf8);
+  --bubble-user-text: #fff;
+  --bubble-ai: rgba(255, 255, 255, .07);
+  --code-bg: rgba(8, 3, 30, .75);
+  --code-text: #ece6ff;
+  --ok: #4ade80; --warn: #fbbf24; --danger: #fb7185;
+}
+
+/* ---------- VOID — hitam pekat, bintang putih ---------- */
+:root[data-theme='void'] {
+  --bg: #000;
+  --text: #f4f4f5;
+  --text-dim: #a1a1aa;
+  --primary: #e4e4e7;
+  --secondary: #a5b4fc;
+  --accent: #ffffff;
+  --glow: rgba(255, 255, 255, .22);
+  --glass: rgba(10, 10, 12, .64);
+  --glass-strong: rgba(8, 8, 10, .93);
+  --glass-border: rgba(255, 255, 255, .15);
+  --shadow: 0 12px 44px rgba(0, 0, 0, .7), inset 0 1px 0 rgba(255, 255, 255, .05);
+  --input-bg: rgba(255, 255, 255, .05);
+  --hover: rgba(255, 255, 255, .09);
+  --scroll: rgba(255, 255, 255, .3);
+  --track: rgba(255, 255, 255, .16);
+  --grad: linear-gradient(135deg, #52525b 0%, #a1a1aa 50%, #f4f4f5 100%);
+  --bubble-user: linear-gradient(135deg, #3f3f46, #71717a);
+  --bubble-user-text: #fff;
+  --bubble-ai: rgba(255, 255, 255, .05);
+  --code-bg: rgba(255, 255, 255, .06);
+  --code-text: #f4f4f5;
+}
+:root[data-theme='void'] .btn-primary,
+:root[data-theme='void'] .chip.is-active,
+:root[data-theme='void'] .tab.is-active,
+:root[data-theme='void'] .plus-btn,
+:root[data-theme='void'] .send-btn,
+:root[data-theme='void'] .btn-start,
+:root[data-theme='void'] .tool-chip,
+:root[data-theme='void'] .play-btn,
+:root[data-theme='void'] .msg.ai .msg-avatar { color: #09090b; }
+
+/* ---------- SKY — langit biru cerah ---------- */
+:root[data-theme='sky'] {
+  --bg: #4aa8f5;
+  --text: #0b2545;
+  --text-dim: #3f6490;
+  --primary: #1d7be0;
+  --secondary: #0ea5e9;
+  --accent: #ff8a3d;
+  --glow: rgba(29, 123, 224, .38);
+  --glass: rgba(255, 255, 255, .66);
+  --glass-strong: rgba(255, 255, 255, .94);
+  --glass-border: rgba(255, 255, 255, .85);
+  --shadow: 0 12px 38px rgba(15, 70, 140, .26), inset 0 1px 0 rgba(255, 255, 255, .9);
+  --input-bg: rgba(255, 255, 255, .6);
+  --hover: rgba(29, 123, 224, .11);
+  --scroll: rgba(11, 37, 69, .3);
+  --track: rgba(11, 37, 69, .16);
+  --grad: linear-gradient(135deg, #0ea5e9 0%, #1d7be0 55%, #6366f1 100%);
+  --bubble-user: linear-gradient(135deg, #1d7be0, #38b6ff);
+  --bubble-user-text: #fff;
+  --bubble-ai: rgba(255, 255, 255, .78);
+  --code-bg: rgba(11, 37, 69, .92);
+  --code-text: #e8f2ff;
+  --ok: #16a34a; --warn: #d97706; --danger: #e11d48;
+}
+:root[data-theme='sky'] .pixel-meta,
+:root[data-theme='sky'] .pixel-tip { color: #fff; text-shadow: 0 1px 6px rgba(10, 60, 130, .8); }
+:root[data-theme='sky'] .welcome-hero h2,
+:root[data-theme='sky'] .tagline { text-shadow: none; }
+
+/* ---------- Pratinjau tema (di pengaturan) ---------- */
+.theme-prev { display: block; position: relative; overflow: hidden; height: 92px; border-radius: 12px; border: 1px solid rgba(255, 255, 255, .15); }
+.tp-fantasy {
+  background:
+    radial-gradient(circle at 18% 28%, rgba(244, 114, 182, .75), transparent 46%),
+    radial-gradient(circle at 82% 22%, rgba(56, 189, 248, .7), transparent 50%),
+    linear-gradient(135deg, #3b1a8a, #150a3a);
+}
+.tp-fantasy i { position: absolute; top: -6px; left: 70%; width: 48px; height: 2px; background: linear-gradient(90deg, transparent, #7dd3fc); transform: rotate(35deg); animation: meteor 2.6s linear infinite; }
+.tp-fantasy i:nth-child(2) { top: 20px; left: 95%; animation-delay: 1.2s; }
+@keyframes meteor { from { transform: translate(0, 0) rotate(35deg); opacity: 1; } to { transform: translate(-150px, 110px) rotate(35deg); opacity: 0; } }
+.tp-void {
+  background:
+    radial-gradient(1.4px 1.4px at 12% 24%, #fff, transparent), radial-gradient(1px 1px at 30% 70%, #fff, transparent),
+    radial-gradient(1.6px 1.6px at 48% 38%, #fff, transparent), radial-gradient(1px 1px at 64% 78%, #fff, transparent),
+    radial-gradient(1.4px 1.4px at 80% 30%, #fff, transparent), radial-gradient(1px 1px at 90% 62%, #fff, transparent),
+    radial-gradient(1px 1px at 22% 48%, #fff, transparent), radial-gradient(1.2px 1.2px at 72% 14%, #fff, transparent), #000;
+}
+.tp-sky {
+  background:
+    radial-gradient(ellipse 34px 14px at 24% 68%, #fff 60%, transparent 62%), radial-gradient(ellipse 44px 18px at 36% 64%, #fff 60%, transparent 62%),
+    radial-gradient(ellipse 36px 14px at 68% 40%, rgba(255, 255, 255, .95) 60%, transparent 62%), radial-gradient(ellipse 28px 12px at 78% 44%, #fff 60%, transparent 62%),
+    linear-gradient(180deg, #2b86ee, #9bd8ff);
+}
